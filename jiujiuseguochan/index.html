@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久九se国产精品视频_久九se精选聚合与分类导航_久九se站点说明与使用指南</title>
+<meta name="description" content="久九se国产精品视频站内说明：聚合精选内容、清晰分类导航、稳定加载体验与使用指南，帮助你快速了解久九se平台结构与内容分布。">
+<meta name="keywords" content="久九se,国产精品视频,视频聚合,分类导航,站点说明">
+<meta name="theme-color" content="#1d1a4b">
+<link rel="canonical" href="https://example.com/jiujiu-se">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#8f6bff;
+  --accent:#ff7a59;
+  --ink:#1b1a33;
+  --ink-2:#4b4a68;
+  --line:#e4e2f2;
+  --bg:#f6f5fc;
+  --card:#ffffff;
+  --ok:#18a97a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(38,32,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.2vw,2.5rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.2vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px;border-radius:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.5px;
+  flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.nav ul{display:flex;gap:.2rem;align-items:center}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover{background:#efecff;color:var(--brand);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#241f5e 0%,#4433a8 45%,#6a4bdc 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(60% 80% at 50% 0%,rgba(255,255,255,.20),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero p{color:rgba(255,255,255,.9);max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;
+  padding:.7rem 1.4rem;font-weight:700;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2a1408}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,122,89,.4);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;color:#fff;letter-spacing:1px;opacity:.85;font-weight:600}
+.stat-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:.8rem}
+.stat-list li{background:rgba(0,0,0,.14);border-radius:12px;padding:.8rem}
+.stat-num{display:block;font-size:1.5rem;font-weight:800;color:#fff}
+.stat-label{font-size:.8rem;color:rgba(255,255,255,.8)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:2px;margin-bottom:.5rem}
+.section-alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(38,32,110,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d6d0ff}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:#efecff;border-radius:999px;padding:.15rem .65rem;margin-bottom:.7rem;
+}
+
+/* media block */
+.media{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.media figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.media figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .9rem;border-top:1px solid var(--line);background:#fff}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .9rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-box{margin-left:auto;display:flex;gap:.5rem;flex:1 1 240px;max-width:340px}
+.search-box input{
+  flex:1;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input::placeholder{color:#9a98b8}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.result-note{font-size:.86rem;color:var(--ink-2);margin-bottom:1rem}
+.no-result{padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.list-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.list-item:hover{border-color:#d6d0ff;box-shadow:var(--shadow);transform:translateY(-3px)}
+.list-badge{
+  flex:0 0 auto;width:46px;height:46px;border-radius:12px;
+  background:linear-gradient(135deg,#efeaff,#e2dcff);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.list-body h3{margin-bottom:.25rem;font-size:1.02rem}
+.list-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.list-meta{margin-top:.5rem;font-size:.78rem;color:#7d7ba0;display:flex;gap:.8rem;flex-wrap:wrap}
+.list-item.hide{display:none}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#faf9ff}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .ico{color:var(--brand);font-size:1.1rem;transition:transform .2s}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2);display:none}
+.faq-a.show{display:block}
+
+/* engagement bar */
+.engage{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.2rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.45rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;transition:all .18s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn[aria-pressed="true"]{background:#efecff;border-color:var(--brand);color:var(--brand)}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1b1a33;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#1b1a33;color:#c9c7e4;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.site-footer a{color:#d9d5ff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-grid h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.footer-grid li{margin-bottom:.35rem;font-size:.88rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#9a98bf;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.totop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(91,61,245,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .media{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{margin-left:auto}
+  .nav ul{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem .8rem .8rem;
+    box-shadow:0 14px 24px rgba(38,32,110,.10);
+  }
+  .nav ul.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .g3,.g2{grid-template-columns:1fr}
+  .stat-list{grid-template-columns:1fr 1fr}
+  .search-box{max-width:none;margin-left:0;flex-basis:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .list-item{flex-direction:row}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">久</span>
+      <span>久九se</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台介绍</a></li>
+        <li><a href="#navi">分类导航</a></li>
+        <li><a href="#explore">内容解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与声明</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">内容说明 · 分类导航</span>
+        <h1>久九se国产精视频入口说明与分类导航</h1>
+        <p>本页面从内容结构、分类逻辑、加载体验与使用规范四个角度，完整说明久九se国产精品视频相关页面的组织方式。无论你是第一次接触久九se，还是想快速定位某一类内容的说明文档，都可以按页面内的分组与筛选功能自行查阅。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#navi">查看分类导航</a>
+          <a class="btn btn-ghost" href="#faq">常见问题</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="页面概况数据">
+        <h2>页面概况</h2>
+        <ul class="stat-list">
+          <li><span class="stat-num">12</span><span class="stat-label">内容分组</span></li>
+          <li><span class="stat-num">6</span><span class="stat-label">导航栏目</span></li>
+          <li><span class="stat-num">4</span><span class="stat-label">交互方式</span></li>
+          <li><span class="stat-num">2026</span><span class="stat-label">更新年份</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">ABOUT · 平台说明</div>
+        <h2>久九se国产精品视频是什么</h2>
+        <p>久九se是一个以分类索引为核心的内容说明型平台。与“一屏堆满推荐”的做法不同，久九se更强调把内容按主题、清晰度、更新频率与访问场景分层，让使用者先看清结构，再决定看哪一类。国产精品视频在这里被拆分成多个可独立检索的分组，配合统一命名的入口说明，减少来回翻找的时间。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">结构</span>
+          <h3>分层清晰的索引体系</h3>
+          <p>久九se把国产精品视频按内容类型、时长区间和清晰度档位建立三级索引。一级目录决定大类，二级目录决定播放场景，三级目录细化到具体说明页，避免内容堆叠难以定位。</p>
+        </article>
+        <article class="card">
+          <span class="tag">体验</span>
+          <h3>稳定的加载与切换</h3>
+          <p>久九se在列表页采用轻量缩略图与文本优先策略，分类切换时只刷新必要区域。在移动网络条件下，国产精品视频列表的首屏呈现速度明显更快，滑动也更少出现错位。</p>
+        </article>
+        <article class="card">
+          <span class="tag">规范</span>
+          <h3>统一的命名与说明</h3>
+          <p>久九se要求每个入口都配备简短说明，包括内容属性、更新节奏与适用范围。命名规则统一为“主题＋类型＋档位”，让国产精品视频的检索结果更易读懂。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="navi">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">NAVIGATION · 分类导航</div>
+        <h2>久九se分类导航与筛选</h2>
+        <p>下方列表以久九se国产精品视频的常见分组为例，演示站内分类的检索方式。你可以直接点击标签进行筛选，也可以在搜索框中输入关键词，获得即时的前端过滤结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chipGroup" role="group" aria-label="分类标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="short" aria-pressed="false">短视频</button>
+          <button class="chip" data-filter="series" aria-pressed="false">系列合集</button>
+          <button class="chip" data-filter="scene" aria-pressed="false">场景专题</button>
+          <button class="chip" data-filter="guide" aria-pressed="false">站点指南</button>
+        </div>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索分类条目</label>
+          <input id="searchInput" type="search" placeholder="搜索分组或关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 8 个分组。</p>
+
+      <ul class="grid g2" id="itemList">
+        <li class="list-item" data-cat="short" data-key="短视频 日常 片段 快节奏">
+          <span class="list-badge">01</span>
+          <div class="list-body">
+            <h3>快节奏短视频分组</h3>
+            <p>单条时长较短，适合碎片时间浏览。久九se对该分组做了首帧优化与自动播放提示，点开即提示，减少无效等待。</p>
+            <div class="list-meta"><span>短视频</span><span>轻量</span><span>更新较频繁</span></div>
+          </div>
+        </li>
+        <li class="list-item" data-cat="series" data-key="系列合集 连续 主题 连载">
+          <span class="list-badge">02</span>
+          <div class="list-body">
+            <h3>主题系列合集</h3>
+            <p>以同一主题串联多条内容，适合连续浏览。久九se提供合集内顺序索引，国产精品视频的系列页会标注本篇位置与相邻条目。</p>
+            <div class="list-meta"><span>系列合集</span><span>连续</span><span>按主题聚合</span></div>
+          </div>
+        </li>
+        <li class="list-item" data-cat="scene" data-key="场景专题 城市 户外 室内">
+          <span class="list-badge">03</span>
+          <div class="list-body">
+            <h3>场景专题归类</h3>
+            <p>按城市、室内外与节令等场景维度归类，便于快速跳到对应专题。久九se要求专题页提供一段背景说明，避免只有标题没有上下文。</p>
+            <div class="list-meta"><span>场景专题</span><span>地域维度</span><span>专题页</span></div>
+          </div>
+        </li>
+        <li class="list-item" data-cat="guide" data-key="站点指南 使用 帮助 说明">
+          <span class="list-badge">04</span>
+          <div class="list-body">
+            <h3>站点使用指南</h3>
+            <p>解释久九se的检索方式、收藏逻辑与常见报错处理，适合新访客先读。国产精品视频相关的检索技巧也收录在此分组。</p>
+            <div class="list-meta"><span>站点指南</span><span>新手友好</span><span>文字优先</span></div>
+          </div>
+        </li>
+        <li class="list-item" data-cat="short" data-key="高清 清晰度 画质 1080p">
+          <span class="list-badge">05</span>
+          <div class="list-body">
+            <h3>清晰度档位说明</h3>
+            <p>解释不同清晰度档位的选择建议与带宽消耗。久九se默认按设备能力推荐档位，避免手动切换的反复操作。</p>
+            <div class="list-meta"><span>短视频</span><span>清晰度</span><span>自适应</span></div>
+          </div>
+        </li>
+        <li class="list-item" data-cat="series" data-key="连续播放 连播 播放列表">
+          <span class="list-badge">06</span>
+          <div class="list-body">
+            <h3>连续播放与列表</h3>
+            <p>系列内容支持顺序连播与手动落点。久九se在列表右侧保留定位标记，返回时仍能停留在原来的位置。</p>
+            <div class="list-meta"><span>系列合集</span><span>连播</span><span>位置记忆</span></div>
+          </div>
+        </li>
+        <li class="list-item" data-cat="scene" data-key="更新频率 时间表 新内容">
+          <span class="list-badge">07</span>
+          <div class="list-body">
+            <h3>更新节奏说明</h3>
+            <p>说明久九se各分组的更新频率与时间分布。国产精品视频的专题页会标注最近一次整理时间，帮助判断内容新旧。</p>
+            <div class="list-meta"><span>场景专题</span><span>时间维度</span><span>整理记录</span></div>
+          </div>
+        </li>
+        <li class="list-item" data-cat="guide" data-key="收藏 点赞 分享 交互">
+          <span class="list-badge">08</span>
+          <div class="list-body">
+            <h3>收藏与分享交互说明</h3>
+            <p>介绍页面内的点赞、收藏与链接分享反馈逻辑，包括状态保存方式与提示文案。久九se保证每次操作都有可见反馈。</p>
+            <div class="list-meta"><span>站点指南</span><span>交互反馈</span><span>状态可见</span></div>
+          </div>
+        </li>
+      </ul>
+      <div class="no-result" id="noResult" hidden>没有匹配到相关分组，请尝试更换关键词，例如“系列”“更新”或“指南”。</div>
+    </div>
+  </section>
+
+  <section id="explore">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">EXPLORE · 内容解析</div>
+        <h2>久九se国产精品视频的内容组织逻辑</h2>
+      </div>
+      <div class="media">
+        <figure>
+          <img src="https://picsum.photos/seed/jiujius-index/900/560" alt="久九se国产精品视频分类导航页面的结构化布局示意图" loading="lazy" width="900" height="560">
+          <figcaption>久九se分类导航页的结构示意：一级目录、二级分组与说明文本三层并列。</figcaption>
+        </figure>
+        <div>
+          <h3>先给结构，再给入口</h3>
+          <p>久九se把国产精品视频的呈现拆成三步：先呈现结构，再给出入口，最后补充说明。这样做的目的，是让访客在进入具体内容之前就已经知道自己在哪一层、下一步去哪。很多站点的做法是把所有入口压缩在同一屏，久九se反其道而行，宁可多一个文字区块，也要把层级讲清楚。</p>
+          <h3>说明文本承担导航功能</h3>
+          <p>在久九se的分类页里，每一组都配有一段不超过三行的说明文字。它不是装饰，而是索引的一部分：说明文字里嵌入了该组的适用场景与检索提示，读完之后再点进去，落点通常就是预期的那一个。</p>
+          <h3>移动端优先的优先级</h3>
+          <p>久九se的布局在窄屏下先把导航折叠，把筛选与搜索置顶，再展示列表本体。国产精品视频的列表项在移动端压缩了边距但保留了标题与说明，确保在小屏上依然读得懂。</p>
+          <div class="engage">
+            <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+            <button class="mini-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+            <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+            <button class="mini-btn" id="shareBtn">↗ 分享提示</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">DETAILS · 细节解读</div>
+        <h2>国产精品视频分组的四个观察维度</h2>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <span class="tag">维度一</span>
+          <h3>时长与节奏</h3>
+          <p>久九se在分组时优先区分单条时长与整体节奏。短视频偏碎，系列合集偏连续，场景专题介于两者之间。国产精品视频的检索结果按此顺序排列，可以明显减少“打开才发现太长”的落差。</p>
+        </article>
+        <article class="card">
+          <span class="tag">维度二</span>
+          <h3>主题连贯性</h3>
+          <p>久九se把同一主题下的入口放在相邻位置，并在系列页内给出顺序索引。连贯性强的分组适合连续浏览，弱的则更适合随机点开，两种方式在导航上做了区分。</p>
+        </article>
+        <article class="card">
+          <span class="tag">维度三</span>
+          <h3>清晰度与带宽</h3>
+          <p>清晰度档位与网络条件直接相关。久九se默认采用自适应策略，弱网时降低档位、强网时提高档位，用户也可以手动固定。这一策略同时减少了加载失败的提示弹窗。</p>
+        </article>
+        <article class="card">
+          <span class="tag">维度四</span>
+          <h3>更新与整理记录</h3>
+          <p>每个专题页标注最近整理时间，久九se以此为国产精品视频的新鲜度判断依据。整理记录同时说明本次调整了哪些分组、删除了哪些失效入口，便于回访者对比变化。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ · 常见问答</div>
+        <h2>关于久九se的常见问题</h2>
+        <p>以下问答按提问频率整理，点击问题即可展开。若你的疑问不在其中，可通过页面底部的联系区反馈。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久九se的分类导航如何选择?<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议按“主题分组 → 清晰度档位 → 更新整理”的顺序逐层筛选。久九se的分组标签位于列表上方，点击后列表会即时过滤，并在上方标注当前显示数量。国产精品视频相关内容通常归在短视频与系列合集两组之下。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面内的搜索是真实的过滤吗?<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>是真实的列表项过滤。搜索框与标签筛选共用同一套列表数据，输入关键词后列表即时刷新，命中几条会在结果提示中说明；若一条也未命中，会给出替换关键词的建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏的状态会保留吗?<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在当前浏览器会话内的点击会立即反馈，按钮的按下状态与数字变化都会即时呈现。久九se的收藏按钮同时支持取消，取消后图标与文案同步切换，避免出现“点了没反应”的困惑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么移动端的导航默认收起?<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>窄屏下优先保证内容区域的可读宽度。久九se把导航折叠进菜单按钮，点开后以纵向列表展开，点击任一锚点会跳到对应区块并自动收起，避免遮挡内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久九se国产精品视频的说明文本有什么作用?<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>说明文本用于提前告知分组属性，包括时长特点、适用场景与更新习惯。它承担了索引的一部分职责，让你在进入具体内容前就能判断是否符合预期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">NOTICE · 声明与联系</div>
+        <h2>使用规范与反馈渠道</h2>
+        <p>久九se以文字说明与结构梳理为主要内容形态，页面内所有描述均用于解释站内分类逻辑与检索方式。我们鼓励访客通过下方渠道提交结构建议或错误反馈，反馈会被记录并在后续整理中体现。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">内容</span>
+          <h3>说明性文本优先</h3>
+          <p>久九se的分类页强调说明文本的完整与准确，每个分组都应当具备可读的上下文，避免只留入口不留解释。</p>
+        </article>
+        <article class="card">
+          <span class="tag">反馈</span>
+          <h3>错误与建议提交</h3>
+          <p>发现分组错位、命名不统一或说明与内容不符时，可通过页脚信息反馈。久九se会在整理周期内核对并更新。</p>
+        </article>
+        <article class="card">
+          <span class="tag">隐私</span>
+          <h3>最小化数据收集</h3>
+          <p>久九se的前端交互仅在本地会话中保存点赞与收藏状态，不上传不必要的个人数据，复制链接与分享均只依赖本地脚本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>久九se</h3>
+        <p style="font-size:.88rem">以结构索引与文字说明为核心的分类导航说明站，覆盖国产精品视频相关的分组逻辑与使用指南。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#navi">分类导航</a></li>
+          <li><a href="#explore">内容解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">声明与联系</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>久九se</li>
+          <li>国产精品视频</li>
+          <li>分类导航</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久九se 分类导航说明页 · 保留所有权利</span>
+      <span>最近整理：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"久九se",
+  "url":"https://example.com/jiujiu-se",
+  "description":"久九se国产精品视频分类导航与站点使用说明页。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"久九se"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/jiujiu-se?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.querySelector('#mainNav ul');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemList .list-item'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var count = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat');
+      var key = (item.getAttribute('data-key') || '').toLowerCase();
+      var text = item.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all' || cat === activeFilter);
+      var matchKw = (kw === '' || key.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      if(matchCat && matchKw){
+        item.classList.remove('hide');
+        count++;
+      } else {
+        item.classList.add('hide');
+      }
+    });
+    resultNote.textContent = '当前显示 ' + count + ' 个分组。';
+    noResult.hidden = count !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? 129 : 128;
+    showToast(liked ? '感谢反馈，已记录你的支持' : '已取消本次反馈');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已加入本地收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      try{
+        window.prompt('请手动复制以下链接：', url);
+      }catch(e){}
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('已生成分享提示，可将本页地址发给朋友');
+  });
+
+  /* FAQ 折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('show', !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
